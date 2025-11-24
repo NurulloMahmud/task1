@@ -149,3 +149,5 @@ Run the following SQL query:
 ```sql
 SELECT * FROM summary_stats ORDER BY publication_year;
 ```
+
+Thank you Pavel if you really read it this far
